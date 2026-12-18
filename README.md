@@ -31,7 +31,7 @@ Dataset consists customer information for a customer churn prediction problem. I
 
 * **Churn**: A binary indicator (1 or 0) representing whether the customer has churned (1) or not (0).
 
-# `Teck Tech Used`
+# `Tech Used`
 * **Python Programming Language**
 
 Python serves as the primary programming language for data analysis, modeling, and implementation of machine learning algorithms due to its rich ecosystem of libraries and packages.
@@ -127,5 +127,14 @@ The project utilizes standard machine learning libraries like SciPy and scikit-l
 
 # `Outcome`
 The outcome of this customer churn prediction project involves developing a machine learning model to predict whether customers are likely to churn or not. This prediction is based on various customer attributes such as age, gender, location, subscription length, monthly bill, and total usage. The model's primary purpose is to assist in identifying customers who are at a higher risk of churning, enabling the business to take proactive measures to retain them. By using the trained model to predict churn, the company can allocate resources more effectively, personalize engagement strategies, and implement targeted retention efforts. Ultimately, the project's success is measured by the model's ability to make predictions, helping the company reduce churn rates, improve customer satisfaction, and optimize its customer retention strategies.
+
+## Setup
+
+```bash
+python -m pip install -r requirements.txt
+jupyter notebook "Customer Churn Prediction.ipynb"
+```
+
+The notebook loads `customer_churn_large_dataset.xlsx` relative to the repository root.
 
 
